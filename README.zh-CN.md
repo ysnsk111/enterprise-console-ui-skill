@@ -41,6 +41,7 @@ enterprise-console-ui-skill/
 ├── skills/
 │   └── enterprise-console-ui/
 │       └── SKILL.md
+├── CHANGELOG.md
 ├── LICENSE
 ├── README.md
 └── README.zh-CN.md
